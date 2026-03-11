@@ -1,0 +1,20 @@
+<svg width="1440" height="351" viewBox="0 0 1440 351" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_113_62)">
+<rect width="1440" height="351" fill="#F5F5F5"/>
+<g opacity="0.4">
+<line opacity="0.5" x1="169.515" y1="42.7262" x2="6.37274" y2="200.877" stroke="#3896BE" stroke-width="7"/>
+<line opacity="0.5" x1="257.957" y1="-8.48698" x2="-47.5639" y2="287.686" stroke="#3896BE" stroke-width="7"/>
+<line opacity="0.5" x1="204.02" y1="78.3216" x2="40.878" y2="236.472" stroke="#3896BE" stroke-width="7"/>
+</g>
+<g opacity="0.4">
+<line opacity="0.5" x1="1442.52" y1="190.726" x2="1279.37" y2="348.877" stroke="#3896BE" stroke-width="7"/>
+<line opacity="0.5" x1="1530.96" y1="139.513" x2="1225.44" y2="435.686" stroke="#3896BE" stroke-width="7"/>
+<line opacity="0.5" x1="1477.02" y1="226.322" x2="1313.88" y2="384.472" stroke="#3896BE" stroke-width="7"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_113_62">
+<rect width="1440" height="351" fill="white"/>
+</clipPath>
+</defs>
+</svg>
